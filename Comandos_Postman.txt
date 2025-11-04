@@ -1,0 +1,28 @@
+------------POST-----------
+http://127.0.0.1:5000/Musica
+---------------------------
+Body - raw - JSON
+
+{
+  "nome": ",Nosso Momento",
+  "artista": "Vulgo FK",
+  "genero": "Hip Hop/Rap"
+}
+
+------------GET-----------
+http://127.0.0.1:5000/Musica
+http://127.0.0.1:5000/Musica/1
+---------------------------
+
+------------UPDATE-----------
+http://127.0.0.1:5000/Musica/1
+-----------------------------
+{
+  "nome": "Nosso Momento",
+  "artista": "Vulgo FK",
+  "genero": "Hip Hop/Rap"
+}
+
+------------DELETE-----------
+http://127.0.0.1:5000/Musica/1
+-----------------------------
